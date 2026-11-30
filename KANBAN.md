@@ -48,6 +48,47 @@
 - **Hosting:** `exos-web` on Render serves `/bridge/` from main; Terminal-2 reverse-proxies to it when `EXOS_ORIGIN`
   is set. Terminal-2's own `static/bridge` fallback is EXP `198ef91` (Terminal-2 #1016, 2026-09-29).
 
+## Paused until Gate 2 (operator, 2026-11-25 and 2026-11-30)
+
+New product scope waits until Gate 2 (promoter validation) is `Go`; see `docs/venture/VENTURE.md`.
+Security, reliability and go-live work continue. The operator confirmed the pause on 2026-11-30 over a
+request to build the TREK lessons now.
+
+Now instead: 10 problem interviews with NYC promoters by 2026-12-23 (kill criterion 1). Set the
+validation bar in `docs/venture/VENTURE.md` first. Growth drafts the target list and script; outreach is
+the operator's.
+
+**From TREK** (github.com/liketrek/TREK, AGPL-3.0: a design reference only, copy no code), in order:
+1. Ticket markup in confirmation mails: schema.org `EventReservation` JSON-LD, plus the `.pkpass`
+   attached. Wallet passes exist (`GET /v1/me/tickets/:id/pkpass`); the markup doesn't. Never put a
+   rotating secret in it. S. First in line.
+2. MCP write UX: a preview card for each write, 15-minute undo (drafts; unpublish with no sales), OAuth
+   consent grouped in plain words, MCP prompts and resources. M.
+3. Import from a flyer, PDF, email or screenshot with a review step; nothing saved until confirmed; consent
+   before any text goes to a model provider. M.
+4. Expiring, revocable door-staff links (optional PIN) for one event, logged per scan, no account. S–M.
+5. Per-organizer notification settings: events (sale, payout, sold out, refund request, door alert,
+   channel error) by channel (in-app, email, SMS, web push, webhook). M.
+6. Discuss: per-org feature toggles, so advanced modules are off by default for free-tier organizers.
+7. Discuss: in-app AI assistant with the organizer's own key; changes wait as apply/discard cards.
+8. Park: third-party plugin system. 9. Park: an Exos plugin for TREK.
+
+**From Growth** (2026-11-24 pass):
+- Comparison pages plus an all-in fee calculator. Needs the operator's OK, since the pages name
+  competitors. Use the live fee from `supabase/functions/_shared/platformFee.ts`.
+- Multi-platform promoter import (TicketWeb public pages, read-only). Check TicketWeb's terms first.
+- Rights-holder distribution report: per-channel allocation and sales for a club's sign-off.
+- A dedicated two-drink-minimum field (today it goes in the tier's "what's included" line).
+- Tours layer: band tour planner. Idea stage.
+
+## Connector demo (go-live, not paused)
+
+1. Operator: set `EXOS_APP_BASE_URL` (`https://exos-web.onrender.com/bridge`) and `EXOS_OAUTH_DCR=on` in
+   Supabase Edge Functions secrets. Then re-check the feeds (200) and the `registration_endpoint`.
+2. After the #129 rollout: an end-to-end OAuth test.
+3. Then submit to the directory, using the privacy URL `/bridge/privacy`, `docs/mcp.md` and
+   `public/icon-512.png`.
+
 ## Waiting on the operator (2026-11-04)
 
 1. ✅ Door keys and online-event follow-ups applied; the web app that uses them is deployed (2026-11-04).

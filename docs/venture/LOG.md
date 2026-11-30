@@ -3,6 +3,15 @@
 What happened and why, newest first. Only what a future session needs; git
 records the diff.
 
+## 2026-11-30
+
+- Growth relayed a request to build the TREK lessons. Asked the founder
+  directly: the Gate 2 scope pause holds. The TREK items and Growth's open
+  proposals are logged in KANBAN.md under "Paused until Gate 2".
+- Open: founder decides Gate 1 (Go, Pivot, Park or Kill).
+- Open: on `Go`, set the validation bar, then 10 promoter interviews by
+  2026-12-23. Growth drafts the target list and interview script.
+
 ## 2026-11-25
 
 - Venture created with the solo-venturing skill (michael-ilic/solo-venturing
@@ -23,7 +32,4 @@ records the diff.
 - Gate 1 put to the founder (recommendation `Go`); no decision given yet.
   Challenge left: a part-time budget against a plan (docs/gtm-nyc.md) that
   assumes 25 organizers in 90 days and event-night support Thu–Sun.
-- Open: founder decides Gate 1 (Go, Pivot, Park or Kill).
-- Open: on `Go`, phase 2: set the validation bar in VENTURE.md first, then
-  10 problem interviews with NYC promoters by 2026-12-23 (kill criterion 1;
-  Growth's four leads are a start).
+- Gate 1 and phase 2 next steps carried to 2026-11-30.
